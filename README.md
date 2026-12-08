@@ -4,14 +4,14 @@
 Este entregable corresponde a la **Pre-entrega 4 (Módulo 4)** de Data Analytics para **RetailPro**. Incluye el script `m4_consultas_negocio.sql` con consultas analíticas sobre la base de datos **`Ventas_Tech_DB`** (tabla `ventas`) para responder preguntas comerciales sobre facturación mensual, ranking de productos, clientes recurrentes y comparativa frente al promedio de facturación por producto, cerrando con 3 hallazgos clave de negocio.
 
 ## Estructura del repositorio
-- `RetailPro/m4_consultas_negocio.sql`: script con las 4 consultas SQL solicitadas y el bloque final de 3 hallazgos de negocio.
-- `RetailPro/README.md`: documentación general, instrucciones de ejecución y trazabilidad de evidencias.
-- `RetailPro/evidencias/`: capturas de pantalla y/o resultados de ejecución de las consultas en SQL.
+- `m4_consultas_negocio.sql`: script con las 4 consultas SQL solicitadas y el bloque final de 3 hallazgos de negocio.
+- `README.md`: documentación general, instrucciones de ejecución y trazabilidad de evidencias.
+- `evidencias/`: capturas de pantalla y/o resultados de ejecución de las consultas en SQL.
 
 ## Instrucciones de ejecución
 1. Abrí **SQL Server Management Studio (SSMS)** (o tu cliente SQL compatible con T-SQL) y conectate a tu instancia local (`SQLEXPRESS` / servidor configurado).
 2. Verificá que exista la base de datos **`Ventas_Tech_DB`** creada en el Módulo 3 y que contenga la tabla `ventas` con los campos `id_cliente`, `id_producto`, `cantidad`, `precio_unitario` y `fecha_venta`.
-3. Abrí el archivo `RetailPro/m4_consultas_negocio.sql`.
+3. Abrí el archivo `m4_consultas_negocio.sql`.
 4. Ejecutá el script completo (o seleccioná y ejecutá cada consulta por separado) y revisá los resultados devueltos en la grilla de salida.
 
 ## Evidencias y trazabilidad por criterio de rúbrica
